@@ -1,0 +1,34 @@
+
+21. Printing statistics.
+
+=== alu4_nod ===
+
+   Number of wires:                 69
+   Number of wire bits:             89
+   Number of public wires:          10
+   Number of public wire bits:      25
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 74
+     sg13g2_a21o_1                   3
+     sg13g2_a21oi_1                  6
+     sg13g2_a22oi_1                  1
+     sg13g2_and2_1                   4
+     sg13g2_dfrbpq_1                 6
+     sg13g2_dllrq_1                  5
+     sg13g2_inv_1                    4
+     sg13g2_mux2_1                   3
+     sg13g2_nand2_1                  7
+     sg13g2_nand2b_1                 5
+     sg13g2_nand3_1                 11
+     sg13g2_nor2_1                   1
+     sg13g2_nor2b_1                  5
+     sg13g2_nor3_1                   1
+     sg13g2_o21ai_1                  5
+     sg13g2_or2_1                    1
+     sg13g2_xnor2_1                  4
+     sg13g2_xor2_1                   2
+
+   Chip area for module '\alu4_nod': 1054.128600
+

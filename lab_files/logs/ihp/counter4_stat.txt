@@ -1,0 +1,26 @@
+
+21. Printing statistics.
+
+=== counter4 ===
+
+   Number of wires:                 23
+   Number of wire bits:             29
+   Number of public wires:           6
+   Number of public wire bits:       9
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 22
+     sg13g2_a21o_1                   1
+     sg13g2_a21oi_1                  3
+     sg13g2_and3_1                   3
+     sg13g2_dfrbpq_1                 4
+     sg13g2_inv_1                    2
+     sg13g2_mux2_1                   2
+     sg13g2_nand3_1                  1
+     sg13g2_nor3_1                   1
+     sg13g2_o21ai_1                  4
+     sg13g2_xnor2_1                  1
+
+   Chip area for module '\counter4': 390.096000
+

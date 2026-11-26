@@ -1,0 +1,36 @@
+
+21. Printing statistics.
+
+=== mult8 ===
+
+   Number of wires:                989
+   Number of wire bits:           1033
+   Number of public wires:           5
+   Number of public wire bits:      49
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                999
+     AND2_X1                        28
+     AND3_X1                        28
+     AND4_X1                        11
+     AOI21_X1                       37
+     AOI221_X4                       4
+     AOI22_X1                       52
+     DFF_X1                         15
+     INV_X1                         79
+     NAND2_X1                      316
+     NAND3_X1                       86
+     NAND4_X1                      128
+     NOR2_X1                        53
+     NOR3_X1                        10
+     NOR4_X1                         6
+     OAI211_X1                      17
+     OAI21_X1                       73
+     OAI22_X1                        5
+     OR2_X1                          6
+     XNOR2_X1                       38
+     XOR2_X1                         7
+
+   Chip area for module '\mult8': 1076.768000
+

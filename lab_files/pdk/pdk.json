@@ -1,0 +1,202 @@
+{
+  "_comment": [
+    "pdk.json — ทะเบียน PDK ที่คู่มือนี้รองรับ",
+    "แก้ไฟล์นี้เพื่อเพิ่ม/ปรับ PDK ได้เอง โดยไม่ต้องแตะสคริปต์สังเคราะห์",
+    "หน่วย: area = ตารางไมครอน (um^2), voltage = โวลต์, temperature = องศาเซลเซียส"
+  ],
+  "sky130": {
+    "label": "SKY130 high-density (sky130_fd_sc_hd)",
+    "vendor": "SkyWater / Google (open-source)",
+    "process": "sky130_fd_sc_hd",
+    "node_nm": 130,
+    "default_corner": "tt",
+    "corners": {
+      "tt": {
+        "lib": "lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+        "label": "typical",
+        "process_factor": 1.0,
+        "voltage_v": 1.8,
+        "temperature_c": 25
+      }
+    },
+    "dont_use": [
+      "sky130_fd_sc_hd__probe_p_8",
+      "sky130_fd_sc_hd__probec_p_8",
+      "sky130_fd_sc_hd__lpflow_bleeder_1",
+      "sky130_fd_sc_hd__lpflow_clkbufkapwr_1",
+      "sky130_fd_sc_hd__lpflow_clkbufkapwr_16",
+      "sky130_fd_sc_hd__lpflow_clkbufkapwr_2",
+      "sky130_fd_sc_hd__lpflow_clkbufkapwr_4",
+      "sky130_fd_sc_hd__lpflow_clkbufkapwr_8",
+      "sky130_fd_sc_hd__lpflow_clkinvkapwr_1",
+      "sky130_fd_sc_hd__lpflow_clkinvkapwr_16",
+      "sky130_fd_sc_hd__lpflow_clkinvkapwr_2",
+      "sky130_fd_sc_hd__lpflow_clkinvkapwr_4",
+      "sky130_fd_sc_hd__lpflow_clkinvkapwr_8",
+      "sky130_fd_sc_hd__lpflow_decapkapwr_12",
+      "sky130_fd_sc_hd__lpflow_decapkapwr_3",
+      "sky130_fd_sc_hd__lpflow_decapkapwr_4",
+      "sky130_fd_sc_hd__lpflow_decapkapwr_6",
+      "sky130_fd_sc_hd__lpflow_decapkapwr_8",
+      "sky130_fd_sc_hd__lpflow_inputiso0n_1",
+      "sky130_fd_sc_hd__lpflow_inputiso0p_1",
+      "sky130_fd_sc_hd__lpflow_inputiso1n_1",
+      "sky130_fd_sc_hd__lpflow_inputiso1p_1",
+      "sky130_fd_sc_hd__lpflow_inputisolatch_1",
+      "sky130_fd_sc_hd__lpflow_isobufsrc_1",
+      "sky130_fd_sc_hd__lpflow_isobufsrc_16",
+      "sky130_fd_sc_hd__lpflow_isobufsrc_2",
+      "sky130_fd_sc_hd__lpflow_isobufsrc_4",
+      "sky130_fd_sc_hd__lpflow_isobufsrc_8",
+      "sky130_fd_sc_hd__lpflow_isobufsrckapwr_16",
+      "sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1",
+      "sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2",
+      "sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4",
+      "sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4",
+      "sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1",
+      "sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2",
+      "sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4"
+    ],
+    "tie_hi": {
+      "cell": "sky130_fd_sc_hd__conb_1",
+      "port": "HI"
+    },
+    "tie_lo": {
+      "cell": "sky130_fd_sc_hd__conb_1",
+      "port": "LO"
+    },
+    "notes": "ไลบรารี high-density ของ SkyWater 130 nm — เซลล์ตรรกะมาตรฐาน, มี ff/latch ครบ, มีเซลล์ lpflow_* (multi-power-domain) ที่ต้องกันออก",
+    "reference_cells": {
+      "INV": "sky130_fd_sc_hd__inv_1",
+      "NAND2": "sky130_fd_sc_hd__nand2_1",
+      "NOR2": "sky130_fd_sc_hd__nor2_1",
+      "AND2": "sky130_fd_sc_hd__and2_1",
+      "OR2": "sky130_fd_sc_hd__or2_1",
+      "XOR2": "sky130_fd_sc_hd__xor2_1",
+      "MUX2": "sky130_fd_sc_hd__mux2_1",
+      "DFF": "sky130_fd_sc_hd__dfxtp_1",
+      "DFF_SCAN": "sky130_fd_sc_hd__sdfrtp_1",
+      "AOI21": "sky130_fd_sc_hd__a21oi_1"
+    },
+    "sizing_cells": {
+      "NAND2_1": "sky130_fd_sc_hd__nand2_1",
+      "NAND2_2": "sky130_fd_sc_hd__nand2_2",
+      "NAND2_4": "sky130_fd_sc_hd__nand2_4"
+    }
+  },
+  "ihp": {
+    "label": "IHP-SG13G2 (Open Power PDK)",
+    "vendor": "IHP Microelectronics (open-source)",
+    "process": "sg13g2_stdcell",
+    "node_nm": 130,
+    "default_corner": "typ",
+    "corners": {
+      "typ": {
+        "lib": "lib/sg13g2_stdcell_typ_1p20V_25C.lib",
+        "label": "typical",
+        "process_factor": 1.0,
+        "voltage_v": 1.2,
+        "temperature_c": 25
+      },
+      "slow": {
+        "lib": "lib/sg13g2_stdcell_slow_1p08V_125C.lib",
+        "label": "slow (SS-ish)",
+        "process_factor": 1.0,
+        "voltage_v": 1.08,
+        "temperature_c": 125
+      },
+      "fast": {
+        "lib": "lib/sg13g2_stdcell_fast_1p32V_m40C.lib",
+        "label": "fast",
+        "process_factor": 1.0,
+        "voltage_v": 1.32,
+        "temperature_c": -40
+      }
+    },
+    "dont_use": [
+      "sg13g2_lgcp_1",
+      "sg13g2_slgcp_1",
+      "sg13g2_sighold",
+      "sg13g2_dfrbp_2",
+      "sg13g2_sdfrbp_1",
+      "sg13g2_sdfrbp_2",
+      "sg13g2_sdfrbpq_1",
+      "sg13g2_sdfrbpq_2"
+    ],
+    "tie_hi": {
+      "cell": "sg13g2_tiehi",
+      "port": "L_HI"
+    },
+    "tie_lo": {
+      "cell": "sg13g2_tielo",
+      "port": "L_LO"
+    },
+    "notes": "Open Power PDK ของ IHP — ไลบรารีเล็ก (89 เซลล์) ไม่มี D-flop ธรรมดา มีแต่ dfrbp/dfrbpq ที่มีพิน RESET_B, มีครบ 3 corner",
+    "reference_cells": {
+      "INV": "sg13g2_inv_1",
+      "NAND2": "sg13g2_nand2_1",
+      "NOR2": "sg13g2_nor2_1",
+      "AND2": "sg13g2_and2_1",
+      "OR2": "sg13g2_or2_1",
+      "XOR2": "sg13g2_xor2_1",
+      "MUX2": "sg13g2_mux2_1",
+      "DFF": "sg13g2_dfrbpq_1",
+      "AOI21": "sg13g2_a21oi_1"
+    },
+    "sizing_cells": {
+      "NAND2_1": "sg13g2_nand2_1",
+      "NAND2_2": "sg13g2_nand2_2"
+    }
+  },
+  "nangate45": {
+    "label": "Nangate45 (NangateOpenCellLibrary)",
+    "vendor": "Nangate / Synopsys (free reference library)",
+    "process": "Nangate45",
+    "node_nm": 45,
+    "default_corner": "typ",
+    "corners": {
+      "typ": {
+        "lib": "lib/nangate45_typ.lib",
+        "label": "typical",
+        "process_factor": 1.0,
+        "voltage_v": 1.1,
+        "temperature_c": 25
+      }
+    },
+    "dont_use": [
+      "tbufx1",
+      "TBUF_X1",
+      "TBUF_X2",
+      "TBUF_X4",
+      "TBUF_X8",
+      "TBUF_X16",
+      "TBUF_X32"
+    ],
+    "tie_hi": {
+      "cell": "LOGIC1_X1",
+      "port": "Z"
+    },
+    "tie_lo": {
+      "cell": "LOGIC0_X1",
+      "port": "Z"
+    },
+    "notes": "ไลบรารีอ้างอิง 45 nm ใช้หน่วย capacitive_load_unit = ff, leakage_power_unit = nW",
+    "reference_cells": {
+      "INV": "INV_X1",
+      "NAND2": "NAND2_X1",
+      "NOR2": "NOR2_X1",
+      "AND2": "AND2_X1",
+      "OR2": "OR2_X1",
+      "XOR2": "XOR2_X1",
+      "MUX2": "MUX2_X1",
+      "DFF": "DFF_X1",
+      "DFF_SCAN": "SDFFR_X1",
+      "AOI21": "AOI21_X1"
+    },
+    "sizing_cells": {
+      "NAND2_1": "NAND2_X1",
+      "NAND2_2": "NAND2_X2",
+      "NAND2_4": "NAND2_X4"
+    }
+  }
+}

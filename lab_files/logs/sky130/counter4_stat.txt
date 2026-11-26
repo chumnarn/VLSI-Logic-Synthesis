@@ -1,0 +1,29 @@
+
+21. Printing statistics.
+
+=== counter4 ===
+
+   Number of wires:                 23
+   Number of wire bits:             29
+   Number of public wires:           6
+   Number of public wire bits:       9
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 22
+     sky130_fd_sc_hd__a21oi_1        3
+     sky130_fd_sc_hd__a31o_1         1
+     sky130_fd_sc_hd__and3_1         3
+     sky130_fd_sc_hd__clkinv_1       1
+     sky130_fd_sc_hd__dfxtp_1        4
+     sky130_fd_sc_hd__mux2_1         1
+     sky130_fd_sc_hd__nand2b_1       1
+     sky130_fd_sc_hd__nand4_1        1
+     sky130_fd_sc_hd__nor3_1         1
+     sky130_fd_sc_hd__o21a_1         1
+     sky130_fd_sc_hd__o21ai_0        3
+     sky130_fd_sc_hd__or2_0          1
+     sky130_fd_sc_hd__xnor2_1        1
+
+   Chip area for module '\counter4': 192.684800
+
